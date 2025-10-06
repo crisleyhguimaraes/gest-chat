@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>GestChat - Plataforma de atendimento</title>
+        <meta
+            name="description"
+            content="Revolucione o atendimento ao cliente com nossa plataforma inteligente de chatbots"
+        />
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+            rel="stylesheet"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        />
+    </head>
+    <body>
+        <!-- Header -->
+        <header class="header" id="header">
+            <nav class="nav container">
+                <div class="nav__logo">
+                    <div class="nav__logo-icon">
+                        <img
+                            src="./assets/gest chat-bg.png"
+                            alt="GestChat Logo"
+                            class="logo-image"
+                        />
+                    </div>
+                </div>
+
+                <div class="nav__menu" id="nav-menu">
+                    <ul class="nav__list">
+                        <li class="nav__item">
+                            <a href="#home" class="nav__link active-link"
+                                >Inicio</a
+                            >
+                        </li>
+                        <li class="nav__item">
+                            <a href="#about" class="nav__link">Sobre</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#features" class="nav__link">Recursos</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#pricing" class="nav__link">Planos</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#blog" class="nav__link">FAQ</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#contact" class="nav__link">Contato</a>
+                        </li>
+                    </ul>
+                    <div class="nav__close" id="nav-close">
+                        <i class="fas fa-times"></i>
+                    </div>
+                </div>
+
+                <div class="nav__actions">
+                    <a href="#" class="nav__login">Entrar</a>
+                    <a href="#" class="btn btn--primary">Testar Grátis</a>
+                    <div class="nav__toggle" id="nav-toggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main class="main">
+            <!-- Hero Section -->
+            <section class="hero" id="home">
+                <div class="hero__container container">
+                    <div class="hero__data">
+                        <div class="hero__badge">
+                            <span class="badge-text"
+                                >CONECTE • ORGANIZE • VENDA</span
+                            >
+                        </div>
+                        <h1 class="hero__title">
+                            Revolucione seu<br />
+                            Atendimento com<br />
+                            <span class="text-gradient">GestChat</span>
+                        </h1>
+                        <p class="hero__description">
+                            Organize seus atendimentos, gerencie leads e aumente
+                            suas vendas com nossa solução completa de
+                            atendimento.
+                        </p>
+                        <div class="hero__actions">
+                            <a href="#" class="btn btn--primary btn--large">
+                                Teste Grátis
+                            </a>
+                            <a href="#" class="btn btn--outline btn--large">
+                                Agendar Demonstração
+                            </a>
+                        </div>
+
+                        <!-- Trusted by companies -->
+                        <div class="hero__trust">
+                            <p class="trust-text"></p>
+                            <div class="trust-logos">
+                                <div class="trust-logo">
+                                    <span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero__image">
+                        <div class="hero__chatbot">
+                            <div class="chatbot-container">
+                                <img
+                                    src="assets/bot-image.png"
+                                    alt="GestChat AI Robot"
+                                    class="chatbot-main-image"
+                                />
+
+                                <!-- Chat bubbles -->
+                                <div class="chat-bubble bubble-1">
+                                    <i class="fas fa-comment"></i>
+                                </div>
+                                <div class="chat-bubble bubble-2">
+                                    <i class="fas fa-heart"></i>
+                                </div>
+                                <div class="chat-bubble bubble-3">
+                                    <i class="fas fa-star"></i>
+                                </div>
+
+                                <!-- Floating elements -->
+                                <div class="floating-element element-1">
+                                    <i class="fas fa-bolt"></i>
+                                </div>
+                                <div class="floating-element element-2">
+                                    <i class="fas fa-brain"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features Section -->
+            <section class="features section" id="features">
+                <div class="container">
+                    <div class="section__header">
+                        <h2 class="section__title">
+                            Tenha controle total<br />
+                            do seu
+                            <span class="text-gradient">antendimento</span>
+                        </h2>
+                    </div>
+
+                    <div class="features__grid">
+                        <div class="feature-card">
+                            <div class="feature-card__icon">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <h3 class="feature-card__title">
+                                Parametrização de Setores
+                            </h3>
+                            <p class="feature-card__description">
+                                Organize seu fluxo de atendimento com total
+                                controle. Defina facilmente quais departamentos
+                                receberão as conversas e conecte cada cliente ao
+                                agente ideal para resolver sua necessidade.
+                            </p>
+                            <div class="feature-preview">
+                                <div class="tags-container">
+                                    <div class="tag">
+                                        <i class="fas fa-tag"></i>
+                                        Vendas
+                                    </div>
+                                    <div class="tag">
+                                        <i class="fas fa-tag"></i>
+                                        Suporte
+                                    </div>
+                                    <div class="tag">
+                                        <i class="fas fa-tag"></i>
+                                        Financeiro
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-card__icon">
+                                <i class="fas fa-layer-group"></i>
+                            </div>
+                            <h3 class="feature-card__title">
+                                Dados na palma da mão
+                            </h3>
+                            <p class="feature-card__description">
+                                Transforme conversas em decisões estratégicas.
+                                Todo o histórico de atendimento é salvo,
+                                permitindo que você gere relatórios intuitivos e
+                                analise métricas de performance, satisfação e
+                                volume para otimizar sua operação.
+                            </p>
+                            <div class="feature-preview">
+                                <div class="analytics-chart">
+                                    <div
+                                        class="chart-bar"
+                                        style="height: 60%"
+                                    ></div>
+                                    <div
+                                        class="chart-bar"
+                                        style="height: 40%"
+                                    ></div>
+                                    <div
+                                        class="chart-bar"
+                                        style="height: 80%"
+                                    ></div>
+                                    <div
+                                        class="chart-bar"
+                                        style="height: 70%"
+                                    ></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-card__icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3 class="feature-card__title">Gestão de Leads</h3>
+                            <p class="feature-card__description">
+                                Acompanhe a jornada do seu lead de ponta a
+                                ponta. Nossa plataforma oferece rastreabilidade
+                                completa: saiba quando o lead chegou, a duração
+                                do atendimento e, o mais importante, se a
+                                conversa gerou uma venda. Otimize seu funil com
+                                dados precisos.
+                            </p>
+                            <div class="feature-preview">
+                                <div class="platform-icons">
+                                    <i class="fas fa-user-tie"></i>
+                                    <i class="fas fa-handshake"></i>
+                                    <i class="fas fa-shopping-cart"></i>
+                                    <i class="fas fa-dollar-sign"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- How It Works Section -->
+            <section class="how-it-works section" id="about">
+                <div class="container">
+                    <div class="how-it-works__content">
+                        <div class="how-it-works__image">
+                            <div class="dashboard-preview">
+                                <div class="dashboard-header">
+                                    <div class="header-controls">
+                                        <div class="control red"></div>
+                                        <div class="control yellow"></div>
+                                        <div class="control green"></div>
+                                    </div>
+                                </div>
+                                <div class="dashboard-content">
+                                    <div class="sidebar">
+                                        <div class="menu-item active">
+                                            <i class="fas fa-robot"></i>
+                                            <span>Atendimento</span>
+                                        </div>
+                                        <div class="menu-item">
+                                            <i class="fas fa-chart-bar"></i>
+                                            <span>Dashboard</span>
+                                        </div>
+                                        <div class="menu-item">
+                                            <i class="fas fa-cog"></i>
+                                            <span>Configurações</span>
+                                        </div>
+                                    </div>
+                                    <div class="main-content">
+                                        <div class="chat-interface">
+                                            <div class="chat-message bot">
+                                                <div class="avatar">
+                                                    <i class="fas fa-robot"></i>
+                                                </div>
+                                                <div class="message">
+                                                    Olá como podemos te ajudar?
+                                                </div>
+                                            </div>
+                                            <div class="chat-message user">
+                                                <div class="message">
+                                                    Preciso de ajuda com meu
+                                                    pedido
+                                                </div>
+                                                <div class="avatar">
+                                                    <i class="fas fa-user"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Floating chatbot -->
+                            <div class="floating-chatbot">
+                                <img
+                                    src="assets/bot-image2.png"
+                                    alt="ChatNex AI Assistant"
+                                    class="floating-chatbot-image"
+                                />
+                            </div>
+                        </div>
+
+                        <div class="how-it-works__text">
+                            <h2 class="section__title">
+                                Facilidades do<br />
+                                <span class="text-gradient">GestChat</span>
+                            </h2>
+                            <div class="features-list">
+                                <div class="feature-item">
+                                    <div class="feature-number">01</div>
+                                    <div class="feature-content">
+                                        <h4>Configure Facilmente</h4>
+                                        <p>
+                                            Comece a usar em minutos. Nossa
+                                            plataforma foi desenhada para ser
+                                            simples: parametrize seus setores,
+                                            atribua usuários e conecte seus
+                                            números de WhatsApp sem a
+                                            necessidade de conhecimento técnico.
+                                            Menos complicação, mais agilidade
+                                            para o seu negócio.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <div class="feature-number">02</div>
+                                    <div class="feature-content">
+                                        <h4>Decisões Baseadas em Dados</h4>
+                                        <p>
+                                            Transforme conversas em
+                                            inteligência. Tenha acesso a um
+                                            histórico completo de atendimentos e
+                                            gere relatórios com métricas
+                                            essenciais: rastreie a jornada de
+                                            cada lead, monitore o tempo de
+                                            resposta e meça as taxas de
+                                            conversão para otimizar sua
+                                            estratégia e vender mais.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <div class="feature-number">03</div>
+                                    <div class="feature-content">
+                                        <h4>
+                                            Múltiplos Números, um Único Lugar
+                                        </h4>
+                                        <p>
+                                            Conecte quantos números de WhatsApp
+                                            precisar e gerencie todos em uma
+                                            única plataforma centralizada. Isso
+                                            permite que diferentes equipes ou
+                                            filiais operem de forma organizada,
+                                            mantendo a consistência da marca e
+                                            ampliando seu alcance sem perder o
+                                            controle.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn--primary btn--large"
+                                >Saiba mais</a
+                            >
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- USP Section -->
+            <section class="usp section">
+                <div class="container">
+                    <div class="section__header">
+                        <h2 class="section__title">
+                            Diferenciais &<br />
+                            <span class="text-gradient">Vantagens</span> do
+                            GestChat
+                        </h2>
+                    </div>
+
+                    <div class="usp__grid">
+                        <!-- Primeira linha: 2 cards -->
+                        <div class="usp__row usp__row--top">
+                            <div class="usp-card">
+                                <div class="usp-card__icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <h3 class="usp-card__title">24/7</h3>
+                                <h4 class="usp-card__subtitle">
+                                    Sempre Disponível
+                                </h4>
+                                <p class="usp-card__description">
+                                    Ofereça atendimento 24 horas por dia, 7 dias
+                                    por semana, sem contratar equipe adicional
+                                    ou se preocupar com fusos horários.
+                                </p>
+                            </div>
+
+                            <div class="usp-card">
+                                <div class="usp-card__icon">
+                                    <i class="fas fa-tachometer-alt"></i>
+                                </div>
+                                <h3 class="usp-card__title">Instantâneo</h3>
+                                <h4 class="usp-card__subtitle">
+                                    Respostas Imediatas
+                                </h4>
+                                <p class="usp-card__description">
+                                    Entregue respostas instantâneas para iniciar
+                                    o atendimento, reduzindo tempo de espera e
+                                    aumentando a satisfação.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Segunda linha: 3 cards -->
+                        <div class="usp__row usp__row--bottom">
+                            <div class="usp-card">
+                                <div class="usp-card__icon">
+                                    <i class="fas fa-dollar-sign"></i>
+                                </div>
+                                <h3 class="usp-card__title">Econômico</h3>
+                                <h4 class="usp-card__subtitle">
+                                    Solução Custo-Benefício
+                                </h4>
+                                <p class="usp-card__description">
+                                    Reduza custos operacionais mantendo
+                                    atendimento de alta qualidade com
+                                    organização.
+                                </p>
+                            </div>
+
+                            <div class="usp-card">
+                                <div class="usp-card__icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <h3 class="usp-card__title">Escalável</h3>
+                                <h4 class="usp-card__subtitle">
+                                    Cresce com Seu Negócio
+                                </h4>
+                                <p class="usp-card__description">
+                                    Gerencie milhares de conversas simultâneas
+                                    sem comprometer a qualidade ou tempo de
+                                    resposta. Ideal para qualquer tamanho de
+                                    empresa.
+                                </p>
+                            </div>
+
+                            <div class="usp-card">
+                                <div class="usp-card__icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <h3 class="usp-card__title">Seguro</h3>
+                                <h4 class="usp-card__subtitle">
+                                    Proteção Total
+                                </h4>
+                                <p class="usp-card__description">
+                                    Segurança empresarial com criptografia ponta
+                                    a ponta para proteger informações sensíveis
+                                    dos seus clientes e dados da empresa.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="usp__cta">
+                        <a href="#" class="btn btn--primary btn--large"
+                            >Entre em contato</a
+                        >
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pricing Section -->
+            <section class="pricing section" id="pricing">
+                <div class="container">
+                    <div class="section__header">
+                        <h2 class="section__title">
+                            Planos Simples e<br />
+                            <span class="text-gradient">Transparentes</span>
+                            para Cada Negócio
+                        </h2>
+                    </div>
+
+                    <div class="pricing__grid">
+                        <div class="pricing-card pricing-card--featured">
+                            <div class="pricing-card__badge">Mais Popular</div>
+                            <div class="pricing-card__header">
+                                <h3 class="pricing-card__title">Plano Base</h3>
+                                <p class="pricing-card__description">
+                                    Perfeito para empresas que querem começar
+                                    com organização total do atendimento
+                                </p>
+                                <div class="pricing-card__price">
+                                    <span class="currency">R$</span>
+                                    <span class="amount">249</span>
+                                    <span class="period">,90 / mês</span>
+                                </div>
+                            </div>
+                            <ul class="pricing-card__features">
+                                <li>
+                                    <i class="fas fa-check"></i> 1 número de
+                                    WhatsApp conectado
+                                </li>
+                                <li>
+                                    <i class="fas fa-check"></i> Usuários
+                                    ilimitados
+                                </li>
+                                <li>
+                                    <i class="fas fa-check"></i> Setores
+                                    ilimitados
+                                </li>
+                                <li>
+                                    <i class="fas fa-check"></i> Relatórios e
+                                    analytics
+                                </li>
+                                <li>
+                                    <i class="fas fa-check"></i> Gestão completa
+                                    de leads
+                                </li>
+                                <li>
+                                    <i class="fas fa-check"></i> Suporte técnico
+                                </li>
+                                <li>
+                                    <i class="fas fa-check"></i> Treinamento da
+                                    equipe
+                                </li>
+                            </ul>
+                            <a href="#" class="btn btn--primary btn--full"
+                                >Começar Agora</a
+                            >
+                        </div>
+
+                        <div class="pricing-card">
+                            <div class="pricing-card__header">
+                                <h3 class="pricing-card__title">
+                                    Projetos Personalizados
+                                </h3>
+                                <p class="pricing-card__description">
+                                    Para empresas com necessidades específicas e
+                                    múltiplos números de WhatsApp
+                                </p>
+                                <div class="pricing-card__price">
+                                    <span class="custom-price"
+                                        >Sob Consulta</span
+                                    >
+                                </div>
+                            </div>
+                            <ul class="pricing-card__features">
+                                <li>
+                                    <i class="fas fa-check"></i> Múltiplos
+                                    números de WhatsApp
+                                </li>
+                                <li>
+                                    <i class="fas fa-check"></i> Integração com
+                                    sistemas existentes
+                                </li>
+                                <li>
+                                    <i class="fas fa-check"></i> Customizações
+                                    especiais
+                                </li>
+                                <li>
+                                    <i class="fas fa-check"></i> Suporte
+                                    dedicado
+                                </li>
+                                <li>
+                                    <i class="fas fa-check"></i> Treinamento
+                                    personalizado
+                                </li>
+                                <li>
+                                    <i class="fas fa-check"></i> Consultoria
+                                    estratégica
+                                </li>
+                                <li>
+                                    <i class="fas fa-check"></i> SLA
+                                    diferenciado
+                                </li>
+                            </ul>
+                            <a href="#" class="btn btn--outline btn--full"
+                                >Agendar Reunião</a
+                            >
+                        </div>
+                    </div>
+
+                    <!-- Info Card -->
+                    <div class="pricing__info-card">
+                        <div class="info-card__icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="info-card__content">
+                            <h4 class="info-card__title">Conexões Adicionais</h4>
+                            <p class="info-card__description">
+                                Para cada número de WhatsApp adicional que você quiser conectar, cobramos apenas 
+                                <strong>R$ 30,00/mês</strong> por conexão extra.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ Section -->
+            <section class="faq section" id="blog">
+                <div class="container">
+                    <div class="faq__content">
+                        <div class="faq__image faq__image--left">
+                            <div class="faq-illustration">
+                                <img
+                                    src="./assets/bot-image3.png"
+                                    alt="GestChat Bot"
+                                    class="faq-bot-image"
+                                />
+
+                                <!-- Question bubbles -->
+                                <div class="question-bubble bubble-1">
+                                    <i class="fas fa-question"></i>
+                                </div>
+                                <div class="question-bubble bubble-2">
+                                    <i class="fas fa-lightbulb"></i>
+                                </div>
+                                <div class="question-bubble bubble-3">
+                                    <i class="fas fa-comments"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="faq__text">
+                            <h2 class="section__title">
+                                Perguntas<br />
+                                <span class="text-gradient">Frequentes</span>
+                            </h2>
+
+                            <div class="faq-list">
+                                <div class="faq-item">
+                                    <div class="faq-question">
+                                        <h4>
+                                            Como funciona a parametrização de
+                                            setores no GestChat?
+                                        </h4>
+                                        <button
+                                            class="faq-toggle"
+                                            title="Expandir pergunta"
+                                        >
+                                            <i class="fas fa-chevron-down"></i>
+                                        </button>
+                                    </div>
+                                    <div class="faq-answer">
+                                        <p>
+                                            O GestChat permite que você
+                                            configure diferentes setores
+                                            (vendas, suporte, financeiro, etc.)
+                                            e defina regras para distribuir as
+                                            conversas automaticamente para a
+                                            equipe certa. Cada setor pode ter
+                                            seus próprios usuários e workflows
+                                            personalizados.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="faq-item">
+                                    <div class="faq-question">
+                                        <h4>
+                                            Posso conectar múltiplos números de
+                                            WhatsApp?
+                                        </h4>
+                                        <button
+                                            class="faq-toggle"
+                                            title="Expandir pergunta"
+                                        >
+                                            <i class="fas fa-chevron-down"></i>
+                                        </button>
+                                    </div>
+                                    <div class="faq-answer">
+                                        <p>
+                                            Sim! No plano base você pode
+                                            conectar 1 número de WhatsApp. Para
+                                            múltiplos números, oferecemos
+                                            projetos personalizados que permitem
+                                            conectar quantos números precisar,
+                                            ideal para empresas com filiais ou
+                                            diferentes departamentos.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="faq-item">
+                                    <div class="faq-question">
+                                        <h4>
+                                            Como funciona a gestão de leads na
+                                            plataforma?
+                                        </h4>
+                                        <button
+                                            class="faq-toggle"
+                                            title="Expandir pergunta"
+                                        >
+                                            <i class="fas fa-chevron-down"></i>
+                                        </button>
+                                    </div>
+                                    <div class="faq-answer">
+                                        <p>
+                                            O GestChat rastreia toda a jornada
+                                            do lead: desde o primeiro contato,
+                                            tempo de atendimento, interações e
+                                            se houve conversão em venda. Você
+                                            pode gerar relatórios detalhados e
+                                            acompanhar métricas de performance
+                                            para otimizar seu funil de vendas.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="faq-item">
+                                    <div class="faq-question">
+                                        <h4>
+                                            Preciso de conhecimento técnico para
+                                            usar o GestChat?
+                                        </h4>
+                                        <button
+                                            class="faq-toggle"
+                                            title="Expandir pergunta"
+                                        >
+                                            <i class="fas fa-chevron-down"></i>
+                                        </button>
+                                    </div>
+                                    <div class="faq-answer">
+                                        <p>
+                                            Não! O GestChat foi desenvolvido
+                                            para ser simples e intuitivo. Você
+                                            pode começar a usar em minutos,
+                                            configurar setores, adicionar
+                                            usuários e conectar seus números de
+                                            WhatsApp sem precisar de
+                                            conhecimento técnico. Também
+                                            oferecemos treinamento completo da
+                                            equipe.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="faq__image faq__image--right">
+                            <div class="faq-illustration">
+                                <img
+                                    src="./assets/bot-image4.png"
+                                    alt="GestChat Bot Assistant"
+                                    class="faq-bot-image"
+                                />
+
+                                <!-- Support bubbles -->
+                                <div class="question-bubble bubble-1">
+                                    <i class="fas fa-headset"></i>
+                                </div>
+                                <div class="question-bubble bubble-2">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <div class="question-bubble bubble-3">
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Final CTA Section -->
+            <section class="final-cta section">
+                <div class="container">
+                    <div class="final-cta__content">
+                        <div class="final-cta__image final-cta__image--left">
+                            <img
+                                src="./assets/aviao.png"
+                                alt="Avião - Crescimento"
+                                class="cta-side-image"
+                            />
+                        </div>
+
+                        <div class="final-cta__text">
+                            <h2 class="section__title">
+                                O Futuro do seu
+                                <span class="text-gradient">Atendimento </span
+                                ><br />
+                                Começa Agora!
+                            </h2>
+                            <p class="section__description">
+                                Suas conversas no WhatsApp já são valiosas.
+                                Chegou a hora de transformá-las em sua maior
+                                fonte de inteligência e vendas. Centralize seus
+                                números, organize suas equipes e tome decisões
+                                baseadas em dados para crescer de verdade.
+                            </p>
+                            <div class="final-cta__actions">
+                                <a href="#" class="btn btn--primary btn--large"
+                                    >Começar Agora</a
+                                >
+                                <a href="#" class="btn btn--outline btn--large"
+                                    >Falar com Vendas</a
+                                >
+                            </div>
+                        </div>
+
+                        <div class="final-cta__image final-cta__image--right">
+                            <img
+                                src="./assets/baloes.png"
+                                alt="Balões - Sucesso"
+                                class="cta-side-image"
+                            />
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer" id="contact">
+            <div class="container">
+                <div class="footer__content">
+                    <div class="footer__section">
+                        <div class="footer__logo">
+                            <div class="footer__logo-icon">
+                                <img
+                                    src="./assets/gestChat.jpeg"
+                                    alt="GestChat Logo"
+                                    class="footer-logo-image"
+                                />
+                            </div>
+                        </div>
+                        <p class="footer__description">
+                            Conecte, organize, venda, impressione sempre.
+                        </p>
+                        
+                    </div>
+
+                    <div class="footer__section">
+                        <h3 class="footer__title">Links</h3>
+                        <ul class="footer__links">
+                            <li>
+                                <a href="#about" class="footer__link">Sobre</a>
+                            </li>
+                            <li>
+                                <a href="#features" class="footer__link"
+                                    >Recursos</a
+                                >
+                            </li>
+                            <li>
+                                <a href="#pricing" class="footer__link"
+                                    >Planos</a
+                                >
+                            </li>
+                            <li>
+                                <a href="#blog" class="footer__link"
+                                    >FAQ</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="footer__section">
+                        <h3 class="footer__title">Contatos</h3>
+                        <ul class="footer__links">
+                            <li class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <span>(35) 3522-0795</span>
+                            </li>
+                            <li class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>contato@gestchat.com.br</span>
+                            </li>
+                            <li class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Passos-MG</span>
+                            </li>
+                        </ul>
+                        <div class="footer__social">
+                            <a href="#" class="social-link" title="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social-link" title="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link" title="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                    </div>
+                            
+                        </form>
+                    </div>
+                </div>
+
+                <div class="footer__bottom">
+                    <p class="footer__copyright">
+                        Copyright © 2024 GestChat. Todos os direitos reservados.
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="js/main.js"></script>
+    </body>
+</html>

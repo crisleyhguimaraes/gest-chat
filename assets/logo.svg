@@ -1,0 +1,13 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="32" height="32" rx="8" fill="url(#gradient)"/>
+  <path d="M8 12C8 9.79086 9.79086 8 12 8H20C22.2091 8 24 9.79086 24 12V16C24 18.2091 22.2091 20 20 20H16L12 24V20C9.79086 20 8 18.2091 8 16V12Z" fill="white"/>
+  <circle cx="14" cy="14" r="1.5" fill="#6366F1"/>
+  <circle cx="18" cy="14" r="1.5" fill="#6366F1"/>
+  <path d="M12 18C12 17.4477 12.4477 17 13 17H19C19.5523 17 20 17.4477 20 18C20 18.5523 19.5523 19 19 19H13C12.4477 19 12 18.5523 12 18Z" fill="#6366F1"/>
+  <defs>
+    <linearGradient id="gradient" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+</svg>
